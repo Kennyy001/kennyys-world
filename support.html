@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Developer Support — Kennyy's World</title>
+  <link rel="icon" type="image/png" href="assets/3Logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body{background:#000;color:#e8e8e8}
+    .support-page{width:min(100%,1100px);margin:30px auto 70px;padding:0 16px}
+    .creator-card{border:1px solid #242424;border-radius:22px;padding:16px 15px 18px;background:#030303}
+    .creator-profile{text-align:center;padding:0 10px 25px;border-bottom:1px solid #181818}
+    .creator-avatar{width:130px;height:130px;border:1px solid #252525;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;color:#fff}
+    .creator-avatar{overflow:hidden;border:2px solid #1ed760;box-shadow:0 0 22px #1ed76055}.creator-avatar-image{width:100%;height:100%;object-fit:cover;display:block}
+    .creator-name{font-size:19px;font-weight:800;margin:0 0 14px;letter-spacing:.2px}
+    .creator-role{font-size:14px;color:#bdbdbd;margin:0}
+    .creator-about{padding:29px 0 24px;border-bottom:1px solid #181818}
+    .creator-about h2{font-size:22px;margin:0 0 20px}
+    .creator-about p{font-size:18px;line-height:1.65;color:#d0d0d0;margin:0 0 16px}
+    .creator-about p:last-child{margin-bottom:0}
+    .creator-support{text-align:center;padding:30px 10px 0}
+    .creator-support h2{font-size:18px;margin:0 0 14px}
+    .creator-support p{font-size:14px;color:#c5c5c5;margin:0 0 12px}
+    .razorpay-placeholder{display:inline-block;padding:5px 12px;border-radius:999px;background:#062315;color:#20b45c;font-size:14px;font-weight:700;opacity:.9}
+    @media(max-width:600px){
+      .support-page{margin:16px auto 40px;padding:0 10px}
+      .creator-card{border-radius:18px;padding:13px 12px 16px}
+      .creator-avatar{width:112px;height:112px}
+      .creator-about{padding:24px 0 21px}
+      .creator-about h2{font-size:20px}
+      .creator-about p{font-size:16px}
+    }
+  </style>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="index.html#home" aria-label="Kennyy's World home"><img src="assets/3Logo.png" alt="Kennyy's World" class="brand-logo"></a>
+    <nav aria-label="Main navigation">
+      <a class="nav-item" href="index.html#home"><b>⌂</b> Home</a>
+      <a class="nav-item" href="index.html#tracks"><b>♫</b> My Music</a>
+      <a class="nav-item" href="index.html#comments"><b>▤</b> Guestbook</a>
+      <a class="nav-item active" href="support.html" aria-current="page"><b>♡</b> Developer Support</a>
+    </nav>
+    <div class="side-note"><span class="live-dot"></span> Independent artist<br><small>Real sounds. Your support.</small></div>
+    <a class="admin-link" href="admin.html">Owner login ↗</a>
+  </aside>
+  <main class="main-content">
+    <div class="support-page">
+      <section class="creator-card" aria-label="About the creator and support">
+        <header class="creator-profile">
+          <div class="creator-avatar"><img src="assets/Neon Crown Hooded Anime Avatar.png" alt="Kennyy — Developer profile picture" class="creator-avatar-image"></div>
+          <h1 class="creator-name">KENNYY</h1>
+          <p class="creator-role">OWNER &amp; DEVELOPER — KENNY'S WORLD</p>
+        </header>
+        <section class="creator-about">
+          <h2>About the Creator</h2>
+          <p>Kennyy’s World is a personal music space built with creativity, passion, and a love for music.</p>
+          <p>Created and managed by Kennyy, this platform brings music, lyrics, and creativity together in one place.</p>
+        </section>
+        <section class="creator-support">
+          <h2>Support the Creator</h2>
+          <p>Enjoying the website? You can support my work through Razorpay.</p>
+          <span class="razorpay-placeholder" aria-label="Razorpay link will be added later">Razorpay Support Link</span>
+        </section>
+      </section>
+    </div>
+    <footer><span>© <span id="year"></span> Kennyy's World</span><span>Made for the love of music ♡</span></footer>
+  </main>
+</div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
